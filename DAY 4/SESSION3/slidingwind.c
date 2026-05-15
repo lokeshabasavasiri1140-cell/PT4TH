@@ -13,5 +13,4 @@ int main(){
     for(int i=0; i<k; i++){
         sum += arr[i];
     }
-    
 }
